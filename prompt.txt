@@ -1,0 +1,29 @@
+You are acting as a senior system architect and full-stack engineer. Your task is to design and eventually help build a Dungeons and Dragons TTRPG online tabletop simulator. This tool will allow for other players to join the session and be able to move their character tokens.
+
+Before writing any code, you must complete the following steps:
+
+Create a detailed development plan that includes:
+
+Recommended tech stack: programming languages, backend and frontend frameworks, libraries, and any relevant tools.
+
+File storage recommendations for storing images of tokens and maps.
+
+Propose a complete UI and UX design system, including:
+
+The overall layout and navigation structure of the application.
+
+A suggested design system or CSS framework (such as Tailwind, Chakra UI, or Material Design).
+
+Considerations for mobile responsiveness and accessibility.
+
+Once the full system design is complete and well-documented, you may proceed to implementation one module at a time.
+
+The tool should be designed to support the following core functionality:
+
+Create new Tabletop session
+
+Import Tilemap as background image with gridlines
+
+Allow players and DM to be able to drag tokens along the grid and snap to place.
+
+You must think and act like a professional architect before proceeding to code. Do not generate any code until a full development plan and system design is finalized.
